@@ -1,0 +1,5 @@
+{
+  "name": "Veo Corporate Video Gen",
+  "description": "Generate professional institutional videos using Google's Veo 3 model. Features prompt-based creation with aspect ratio control.",
+  "requestFramePermissions": []
+}
